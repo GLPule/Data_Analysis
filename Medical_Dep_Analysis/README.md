@@ -90,7 +90,7 @@ The generated exports are:
 
 #### ERRD
 
-![MySql ERRD](MYSQL_DataExtraction/Medical_Dep_EERD.png)
+![MySql ERRD](MySQL_DataExtraction/Medical_Dep_EERD.png)
 
 ## Python Analysis
 
